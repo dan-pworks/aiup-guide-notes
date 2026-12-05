@@ -148,8 +148,28 @@ Each example includes a ready-to-copy `docs/` skeleton (vision, requirements, gl
 ```
 
 ----
+
+## SDD with Agents
+
+A small companion section comparing AIUP with the "Spec-Driven Development with Coding Agents" workflow (DeepLearning.AI + JetBrains, Paul Everitt).
+
+[Full Course: Spec-Driven Development with Coding Agents](https://www.youtube.com/watch?v=hy8UstR2NEg&list=PLLzm-4pQz1NE) by JetBrains and DeepLearningAI
+
+- **What it is (summary):** write a project *constitution* (`mission`, `tech stack`, `roadmap`), then build each feature in a loop: **plan spec -> implement -> validate/human review -> replan**, using Git branches/small commits to keep changes controlled.
+
+- **Key files:** `specs/mission.md`, `specs/tech-stack.md`, `specs/roadmap.md`, plus per-feature `plan/requirements/validation` specs and a `CHANGELOG.md`.
+
+- **Why read it:** a lightweight, agent-friendly loop that complements AIUP's full lifecycle and traceability.
+
+Notes:
+- [01 Spec-Driven Development with Coding Agents](SDD%20with%20Agents/Spec-Driven%20Development%20with%20Coding%20Agents.md)
+- [02 AIUP vs SDD with Agents](SDD%20with%20Agents/AIUP%20vs%20SDD%20with%20Agents.md)
+
+----
+
 ## References
 
+### AIUP
 Official / primary sources:
 
 - AI Unified Process (GitHub org): https://github.com/ai-unified-process
@@ -159,11 +179,22 @@ Official / primary sources:
 - AIUP Marketplace (plugins): https://github.com/AI-Unified-Process/marketplace
 - [Spec-driven Development: How AI Changed Everything (And Nothing) by Simon Martinelli @ Spring I/O 26](https://www.youtube.com/watch?v=35dH6q18UtI&t=1263s) (YouTube video)
 
-Additional context (by the AIUP creator, Simon Martinelli):
+Additional context (by the AIUP presenter, Simon Martinelli):
 
 - Simon Martinelli’s site: https://martinelli.ch
 
 > Note: AIUP is an evolving methodology. When in doubt, prefer the official sources above over these notes.
+
+
+### Spec-Driven Development with Coding Agents
+Official / primary sources:
+
+- [Full Course: Spec-Driven Development with Coding Agents](https://www.youtube.com/watch?v=hy8UstR2NEg&list=PLLzm-4pQz1NE) by JetBrains and DeepLearningAI (YouTube video)
+
+Additional context:
+
+- [DeepLearningAI](https://www.deeplearning.ai)
+- [JetBrains](https://www.jetbrains.com)
 
 
 ----
@@ -175,4 +206,4 @@ Additional context (by the AIUP creator, Simon Martinelli):
 
 **Disclaimer:** This repository is an independent personal interpretation and learning reference. It is not official and is not affiliated with, endorsed by, or sponsored by Simon Martinelli, AI Unified Process, or unifiedprocess.ai.
 
-**Trademarks:** "AI Unified Process", "AIUP", and any related names or marks belong to their respective owners. Referenced third-party materials remain subject to their own licenses and terms.
+**Trademarks:** "AI Unified Process", "AIUP", and any related names or marks belong to their respective owners. Referenced third-party materials remain subject to their own licenses and terms. "Spec-Driven Development with Coding Agents" related content belonging to their respective owners.
