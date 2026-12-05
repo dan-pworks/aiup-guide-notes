@@ -2,6 +2,7 @@
 
 > High-level notes based on the DeepLearning.AI + JetBrains course "Spec-Driven Development with Coding Agents" (Paul Everitt). This is a learning summary, not an official transcript.
 
+
 ## What it is
 
 **Spec-Driven Development (SDD)** is a disciplined workflow for building software with coding agents. Instead of "vibe coding" (short prompts, hope for the best), you write and maintain **specs** that capture intent, then let the agent implement in small, reviewed steps.
@@ -9,6 +10,7 @@
 - The **agent is the muscle**; the **spec is the brain**.
 - You act as the **architect/supervisor**: define the problem, constraints, and success criteria; review results.
 - Specs separate **what/why** (the spec) from **how** (the implementation).
+
 
 ## Why use it
 
@@ -18,6 +20,7 @@
 | Context decays between sessions | Specs persist as the project's memory and reload context |
 | Agent guesses intent | Specs define problem, success criteria, constraints, and flows |
 | Fast output creates cognitive debt | Small steps + human review keep changes understandable |
+
 
 ## The workflow (high level)
 
@@ -31,6 +34,7 @@ flowchart TD
     F --> B
     E -- no --> G[Deliver / MVP]
 ```
+
 
 ## Files to create and use
 
@@ -64,6 +68,7 @@ For each feature, create a feature spec (folder/branch per feature). Typical fil
 | `CHANGELOG.md` | Human/stakeholder-readable record of merged changes (can be generated via an agent skill) |
 | Agent/skill files (optional) | Reusable instructions for repeatable workflows (e.g., changelog, validation) |
 
+
 ## Phase by phase
 
 ### 1) Setup
@@ -91,6 +96,7 @@ For each feature, create a feature spec (folder/branch per feature). Typical fil
 - Keep constitution changes traceable (own branch when large).
 - Improve the process (e.g., add a changelog skill, testing policy, responsive-design decision).
 
+
 ## How and when Git is used
 
 Git is part of the control mechanism (small, reviewable, reversible steps).
@@ -108,6 +114,7 @@ Git is part of the control mechanism (small, reviewable, reversible steps).
 
 **Practical habits from the course:** start fresh agent context per feature; keep changes manageable; don't merge until validated; prefer updating specs through the agent so related docs stay in sync.
 
+
 ## Brownfield (existing projects)
 
 The same loop works for legacy codebases:
@@ -115,11 +122,13 @@ The same loop works for legacy codebases:
 2. Derive/generate a constitution (mission, tech stack, roadmap) from what exists.
 3. Continue with the normal feature loop (plan -> implement -> validate -> replan).
 
+
 ## Automation and portability
 
 - **Agent skills:** package repeatable, project-specific workflows (e.g., generate changelog, run validation steps).
 - **Standards/protocols (mentioned):** MCP / agent interoperability concepts help keep workflows portable across agents/editors.
 - The workflow is **tool-agnostic** (IDE/agent can vary); specs keep the process portable.
+
 
 ## One-line summary
 

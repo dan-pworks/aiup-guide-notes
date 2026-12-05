@@ -36,19 +36,19 @@ Non-negotiables (never cut): validation at trust boundaries, error handling that
 
 These files carry the process. Each step reads earlier artifacts and produces/updates its own. Keep them in version control (`docs/` is the conventional location). Each artifact has a guide with how-to and a template.
 
-| Artifact | Purpose | Produced / owned by |
-|---|---|---|
-| [Vision](Artifacts/Vision.md) (`docs/vision.md`) | Product goal, users, scope, and **non-goals**. The source of truth for everything downstream. | Human (written/reviewed) |
-| [Requirements Catalog](Artifacts/Requirements%20Catalog.md) (`docs/requirements.md`) | Requirements catalog: functional (user stories) + non-functional + constraints, with IDs. | Drafted by AI, reviewed by Requirements Engineer |
-| [Glossary](Artifacts/Glossary.md) (`docs/glossary.md`) | Domain terms, used consistently in specs and tests. | With requirements |
-| [Entity Model](Artifacts/Entity%20Model.md) (`docs/entity_model.md`) | Domain entities, attributes, rules, relationships (ER). | Drafted by AI, reviewed |
-| [Stack File](Artifacts/Stack%20File.md) (`docs/architecture/stack.md`) | The technical layers and how each is built/tested (the "stack file"). | Decided per project |
-| [Architecture Decision Record](Artifacts/Architecture%20Decision%20Record.md) (`docs/architecture/decisions/ADR-*.md`) | Architecture Decision Records (ADR-*), linked to NFRs/constraints. | Team; supersede, don't rewrite |
-| [Use Case Diagram](Artifacts/Use%20Case%20Diagram.md) (`docs/use_cases.puml`) | Use case diagram (actors ↔ use cases). | From requirements |
-| [Use Case Specification](Artifacts/Use%20Case%20Specification.md) (`docs/use_cases/UC-*.md`) | Use case specifications (the unit of implementation, testing, acceptance). | Drafted by AI, owned by Requirements Engineer |
-| [Test Case](Artifacts/Test%20Case.md) (`docs/test_cases/TC-*.md`) | End-to-end test cases (journeys chaining use cases, often derived from a business process). | From use cases / business process |
-| [Open Questions](Artifacts/Open%20Questions.md) (`docs/open_questions.md`) | Gaps/ambiguities recorded as OQ-* (never guessed in code). | Anyone; answered by product owner/RE |
-| [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md) (`docs/acceptance/`) | Acceptance protocol per test case (result, tester, date). | Transition / UAT |
+| Artifact                                                                                                               | Purpose                                                                                       | Produced / owned by                              |
+| ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| [Vision](Artifacts/Vision.md) (`docs/vision.md`)                                                                       | Product goal, users, scope, and **non-goals**. The source of truth for everything downstream. | Human (written/reviewed)                         |
+| [Requirements Catalog](Artifacts/Requirements%20Catalog.md) (`docs/requirements.md`)                                   | Requirements catalog: functional (user stories) + non-functional + constraints, with IDs.     | Drafted by AI, reviewed by Requirements Engineer |
+| [Glossary](Artifacts/Glossary.md) (`docs/glossary.md`)                                                                 | Domain terms, used consistently in specs and tests.                                           | With requirements                                |
+| [Entity Model](Artifacts/Entity%20Model.md) (`docs/entity_model.md`)                                                   | Domain entities, attributes, rules, relationships (ER).                                       | Drafted by AI, reviewed                          |
+| [Stack File](Artifacts/Stack%20File.md) (`docs/architecture/stack.md`)                                                 | The technical layers and how each is built/tested (the "stack file").                         | Decided per project                              |
+| [Architecture Decision Record](Artifacts/Architecture%20Decision%20Record.md) (`docs/architecture/decisions/ADR-*.md`) | Architecture Decision Records (ADR-*), linked to NFRs/constraints.                            | Team; supersede, don't rewrite                   |
+| [Use Case Diagram](Artifacts/Use%20Case%20Diagram.md) (`docs/use_cases.puml`)                                          | Use case diagram (actors ↔ use cases).                                                        | From requirements                                |
+| [Use Case Specification](Artifacts/Use%20Case%20Specification.md) (`docs/use_cases/UC-*.md`)                           | Use case specifications (the unit of implementation, testing, acceptance).                    | Drafted by AI, owned by Requirements Engineer    |
+| [Test Case](Artifacts/Test%20Case.md) (`docs/test_cases/TC-*.md`)                                                      | End-to-end test cases (journeys chaining use cases, often derived from a business process).   | From use cases / business process                |
+| [Open Questions](Artifacts/Open%20Questions.md) (`docs/open_questions.md`)                                             | Gaps/ambiguities recorded as OQ-* (never guessed in code).                                    | Anyone; answered by product owner/RE             |
+| [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md) (`docs/acceptance/`)                                         | Acceptance protocol per test case (result, tester, date).                                     | Transition / UAT                                 |
 
 **Rule:** gaps in a specification never become guesses. Record them as open questions (`OQ-*`); a blocking question stops the affected use case until answered.
 
@@ -107,7 +107,6 @@ Keep use cases **disjoint** (a step belongs to one use case). Chain use cases th
 ## 6. Status model (who decides what)
 
 Status is a human decision; tools/agents may suggest, but people own the gates. Each status has its own note with summary, evidence, example, and a template.
-
 
 ```mermaid
 flowchart LR
@@ -192,11 +191,11 @@ Goal: get a **documented, trustworthy baseline** of what the system actually doe
 
 > Worked example: the [Examples](Examples/) show the target `docs/` shape; for brownfield, produce those same artifacts by reverse-engineering real behavior first (Phase A), then use the same spec-first loop per change.
 
-| Phase | Focus | Detailed note |
-|---|---|---|
+| Phase                          | Focus                                                    | Detailed note                                                                                                                                          |
+| ------------------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Phase A — Inventory & Baseline | Reverse-engineer real behavior into specs; baseline gaps | [Phase A - Reverse-Engineer Baseline](Brownfield%20Workflow/Phase%20A%20-%20Inventory%20and%20Baseline/Phase%20A%20-%20Reverse-Engineer%20Baseline.md) |
-| Phase B — Spec-First Evolution | Change spec first; reconcile code/tests in place | [Phase B - Spec-First Evolution](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md) |
-| Phase C — Transition | Regression/E2E, acceptance, safe release | [Phase C - Release and Handover](Brownfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md) |
+| Phase B — Spec-First Evolution | Change spec first; reconcile code/tests in place         | [Phase B - Spec-First Evolution](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md)                  |
+| Phase C — Transition           | Regression/E2E, acceptance, safe release                 | [Phase C - Release and Handover](Brownfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md)                         |
 
 ### Phase A — Inventory & Baseline
 See [Phase A - Reverse-Engineer Baseline](Brownfield%20Workflow/Phase%20A%20-%20Inventory%20and%20Baseline/Phase%20A%20-%20Reverse-Engineer%20Baseline.md) for the full diagram/table.

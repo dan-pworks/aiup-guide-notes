@@ -4,6 +4,7 @@ This note compares **AI Unified Process (AIUP)** (as documented in this vault) w
 
 > Goal: understand both methodologies and when to use which. This is a high-level, practical comparison (not an official position).
 
+
 ## High-level analysis
 
 Both are **spec-driven** and **human-in-the-loop**: the human defines intent, the AI helps produce artifacts/code, and work is reviewed before it becomes "done". 
@@ -12,6 +13,7 @@ Both are **spec-driven** and **human-in-the-loop**: the human defines intent, th
 - **SDD with Agents** is a lightweight **agent-coding operating loop** centered on a **project constitution + per-feature spec + Git-reviewed implementation loop**. It is optimized for day-to-day work with a coding agent and for keeping context/cognitive load under control.
 
 They are compatible: you can run AIUP's process and use the SDD-with-agents loop as the *micro-workflow* inside AIUP Construction.
+
 
 ## Side-by-side
 
@@ -29,6 +31,7 @@ They are compatible: you can run AIUP's process and use the SDD-with-agents loop
 | Automation            | Prompts/skills/agent instructions (tool-agnostic)                          | Agent skills for repeatable workflows (changelog, validation, etc.)          |
 | Tooling stance        | Tool-agnostic; can map to Claude/Codex/Copilot/OpenCode                    | Tool-agnostic; emphasizes portable specs/skills across agents/editors        |
 | "Done"                | Status-driven (Draft->Reviewed->Approved->Implemented->Tested->Done)       | Feature validated/reviewed and merged; roadmap updated                       |
+
 
 ## Flow comparison
 
@@ -49,6 +52,7 @@ flowchart LR
     end
 ```
 
+
 ## Differences
 
 | Topic | AIUP | SDD with Agents |
@@ -60,6 +64,7 @@ flowchart LR
 | Quality gate | Review/approve/test statuses and acceptance records | Human review, tests/checks, validation scorecard, merge discipline |
 | Risk/control | Controls scope/traceability across team and lifecycle | Controls context decay and cognitive debt during agent sessions |
 | Learning curve | Higher (more concepts) | Lower (easy to start) |
+
 
 ## Pros and cons
 
@@ -87,6 +92,7 @@ flowchart LR
 - Can under-specify domain/architecture unless you add those artifacts.
 - "MVP in one go" works only when constitution/spec quality is high.
 
+
 ## When to use which
 
 | Situation | Prefer |
@@ -96,6 +102,7 @@ flowchart LR
 | Complex domain, multiple stakeholders, audit trail needed | AIUP |
 | Existing codebase, need safe incremental change | Both (AIUP brownfield baseline + SDD loop) |
 | Solo dev wanting lightweight discipline | SDD with Agents, borrow AIUP statuses/templates as needed |
+
 
 ## Practical combination (recommended)
 

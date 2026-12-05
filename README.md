@@ -6,6 +6,7 @@ This repository is my own interpretation and understanding of the **AI Unified P
 
 If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Guide.md](AI%20Unified%20Process%20-%20SDD%20Guide.md).
 
+
 ## Start here (learning path)
 
 1. Read this page for the big picture.
@@ -15,10 +16,11 @@ If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Gu
    - [iOS/iPad App](Examples/iOS-iPad%20App/README.md)
 4. Start your own project: copy an example's `docs/` skeleton, adapt `vision.md` / `requirements.md` / `stack.md`, then work use case by use case.
 
-| Starting point | What to do first | Then |
-|---|---|---|
-| **Greenfield** (new) | Write [Vision](Artifacts/Vision.md) + baseline docs (Phase A) | Build per UC: spec → implement → test → audit ([workflow](Greenfield%20Workflow/Phase%20B%20-%20Construction/Phase%20B%20-%20Build%20Use%20Cases.md)) |
+| Starting point            | What to do first                                                          | Then                                                                                                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Greenfield** (new)      | Write [Vision](Artifacts/Vision.md) + baseline docs (Phase A)             | Build per UC: spec → implement → test → audit ([workflow](Greenfield%20Workflow/Phase%20B%20-%20Construction/Phase%20B%20-%20Build%20Use%20Cases.md))                  |
 | **Brownfield** (existing) | Inventory and reverse-engineer real behavior into the same docs (Phase A) | Evolve spec-first: update spec, reconcile code/tests ([workflow](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md)) |
+
 
 ## What is AIUP?
 
@@ -38,6 +40,7 @@ flowchart LR
     S ---|source of truth| S
 ```
 
+
 ## Core principles
 
 | Principle | What it means for engineers |
@@ -48,6 +51,7 @@ flowchart LR
 | Test-protected | Tests lock expected behavior so changes are safe. |
 | Stakeholder-centric | Business validation happens every iteration. |
 | Traceable | Requirements ↔ use cases ↔ rules ↔ tests ↔ code stay linked. |
+
 
 ## Lifecycle (phases)
 
@@ -69,6 +73,7 @@ flowchart LR
 | [03 Construction](Phases/03%20Construction.md) | Build spec-first, per use case | Working, tested use cases | Spec → implement → test → audit |
 | [04 Transition](Phases/04%20Transition.md) | Accept and release | Accepted increment, docs, release | UAT evidence, handover |
 
+
 ## Artifacts (the backbone)
 
 Artifacts live in `docs/` in a real project and are versioned with code. This vault includes a how-to + template for each:
@@ -87,6 +92,7 @@ Artifacts live in `docs/` in a real project and are versioned with code. This va
 | Open Questions | Gaps/ambiguities (OQ-*) — never guess | [Open Questions](Artifacts/Open%20Questions.md) |
 | Acceptance Protocol | UAT evidence/sign-off | [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md) |
 
+
 ## Use Case = Unit of work
 
 A **Use Case** is the central unit: one actor goal, one observable outcome. It drives implementation, tests, and acceptance.
@@ -101,7 +107,7 @@ flowchart LR
     
 ```
 
-----
+
 ## Workflows
 
 | Workflow | When to use | Entry point |
@@ -160,7 +166,6 @@ Notes:
 - [02 AIUP vs SDD with Agents](SDD%20with%20Agents/AIUP%20vs%20SDD%20with%20Agents.md)
 
 
-
 ## References
 
 ### AIUP
@@ -180,6 +185,7 @@ Additional context (by the AIUP presenter, Simon Martinelli):
 > Note: AIUP is an evolving methodology. When in doubt, prefer the official sources above over these notes.
 
 
+
 ## Spec-Driven Development with Coding Agents
 Official / primary sources:
 
@@ -189,7 +195,6 @@ Additional context:
 
 - [DeepLearningAI](https://www.deeplearning.ai)
 - [JetBrains](https://www.jetbrains.com)
-
 
 
 ## License & Disclaimer
