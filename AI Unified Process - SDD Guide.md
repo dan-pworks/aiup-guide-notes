@@ -285,6 +285,7 @@ See [Examples/](Examples/) for two filled-in doc sets (same requirements, differ
 - **AIUP** — AI Unified Process.
 - **SDD** — Spec-Driven Development; specs are the source of truth.
 - **UC / BR / OQ / TC / ADR** — Use Case / Business Rule / Open Question / Test Case / Architecture Decision Record.
+- **FR / NFR** — Functional Requirements / Non-Functional Requirements.
 - **Spec-anchored (level 2)** — Specs live with the code for the system's lifetime and are updated on every change.
 - **Reconcile** — Update existing code/tests to match a changed spec, in place (not regenerate).
 - **Coverage audit** — Evidence matrix mapping spec units to code and tests. 

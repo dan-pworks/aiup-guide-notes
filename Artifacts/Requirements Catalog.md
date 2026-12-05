@@ -11,12 +11,12 @@ Capture functional requirements, non-functional requirements (NFRs), and constra
 - **Update when:** a new/changed need is accepted. Never change meaning silently; new behavior = new/updated requirement with a status change.
 
 ## How to create
-1. Derive functional requirements from vision goals (one user-observable capability each). Write as user stories where it helps.
-2. Capture NFRs (performance, security, usability, reliability, accessibility, maintainability, etc.) with measurable criteria.
-3. Capture constraints (tech, regulatory, integration, budget/time, mandated stack) — constraints limit solutions, not features.
+1. Derive Functional Requirements (*FRs*) from vision goals (one user-observable capability each). Write as user stories where it helps.
+2. Capture Non-Functional Requirements (*NFRs*) — performance, security, usability, reliability, accessibility, maintainability, etc. — with measurable criteria.
+3. Capture Constraints (*CON*s)  — tech, regulatory, integration, budget/time, mandated stack — constraints limit solutions, not features.
 4. Assign stable IDs: `FR-*`, `NFR-*`, `CON-*`. Keep them immutable; deprecate rather than renumber.
 5. Record assumptions and push unknowns to [[Open Questions]] (`OQ-*`) instead of guessing.
-6. Link each FR to the use cases that realize it (filled as UCs are specified).
+6. Link each *FR* to the use cases that realize it (filled as *UCs* are specified).
 
 ## Quality checks
 - [ ] Every requirement has a unique ID, clear text, and a status.
