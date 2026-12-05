@@ -4,7 +4,9 @@
 
 This repository is my own interpretation and understanding of the **AI Unified Process (AIUP)**. I’m documenting it to explain and describe how AIUP works, based on the official AIUP resources and the notes in this vault. This is a learning/reference guide, not an official specification.
 
-If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Guide.md](AI%20Unified%20Process%20-%20SDD%20Guide.md).
+If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Guide.md](AI%20Unified%20Process%20-%20SDD%20Guide.md). 
+
+For where **AIUP** fits in a typical **SDLC** and how to approach design/architecture, see [AIUP in the SDLC process](SDLC/AIUP%20in%20the%20SDLC.md).
 
 
 ## Start here (learning path)
