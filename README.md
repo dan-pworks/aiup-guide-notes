@@ -20,7 +20,6 @@ If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Gu
 | **Greenfield** (new) | Write [Vision](Artifacts/Vision.md) + baseline docs (Phase A) | Build per UC: spec → implement → test → audit ([workflow](Greenfield%20Workflow/Phase%20B%20-%20Construction/Phase%20B%20-%20Build%20Use%20Cases.md)) |
 | **Brownfield** (existing) | Inventory and reverse-engineer real behavior into the same docs (Phase A) | Evolve spec-first: update spec, reconcile code/tests ([workflow](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md)) |
 
-----
 ## What is AIUP?
 
 AIUP is a **Spec-Driven Development (SDD)** methodology where **requirements/specs are the source of truth** (not code). You describe *what the system must do* (behavior), then use AI to help implement and test it — while keeping specs, code, and tests aligned over time.
@@ -39,7 +38,6 @@ flowchart LR
     S ---|source of truth| S
 ```
 
-----
 ## Core principles
 
 | Principle | What it means for engineers |
@@ -51,7 +49,6 @@ flowchart LR
 | Stakeholder-centric | Business validation happens every iteration. |
 | Traceable | Requirements ↔ use cases ↔ rules ↔ tests ↔ code stay linked. |
 
-----
 ## Lifecycle (phases)
 
 AIUP uses four phases, but **iteratively** (not waterfall). Each increment touches all phases and delivers working use cases.
@@ -72,7 +69,6 @@ flowchart LR
 | [03 Construction](Phases/03%20Construction.md) | Build spec-first, per use case | Working, tested use cases | Spec → implement → test → audit |
 | [04 Transition](Phases/04%20Transition.md) | Accept and release | Accepted increment, docs, release | UAT evidence, handover |
 
-----
 ## Artifacts (the backbone)
 
 Artifacts live in `docs/` in a real project and are versioned with code. This vault includes a how-to + template for each:
@@ -91,7 +87,6 @@ Artifacts live in `docs/` in a real project and are versioned with code. This va
 | Open Questions | Gaps/ambiguities (OQ-*) — never guess | [Open Questions](Artifacts/Open%20Questions.md) |
 | Acceptance Protocol | UAT evidence/sign-off | [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md) |
 
-----
 ## Use Case = Unit of work
 
 A **Use Case** is the central unit: one actor goal, one observable outcome. It drives implementation, tests, and acceptance.
@@ -119,7 +114,7 @@ flowchart LR
 
 **Brownfield rule of thumb:** reverse-engineer before you rewrite; reconcile, don’t regenerate.
 
-----
+
 ## Examples (end-to-end)
 
 Two small examples show the same AIUP doc set for the same requirements (Google/Apple sign-in, show name/email, show error on failure) — one per stack:
@@ -131,7 +126,7 @@ Two small examples show the same AIUP doc set for the same requirements (Google/
 
 Each example includes a ready-to-copy `docs/` skeleton (vision, requirements, glossary, entity model, stack, ADR, UC diagram/specs, test case, open questions, acceptance).
 
-----
+
 ## Repository map
 
 ```text
@@ -147,7 +142,6 @@ Each example includes a ready-to-copy `docs/` skeleton (vision, requirements, gl
 └── Examples/                               # end-to-end examples (Spring Boot, iOS/iPad)
 ```
 
-----
 
 ## SDD with Agents
 
@@ -165,7 +159,7 @@ Notes:
 - [01 Spec-Driven Development with Coding Agents](SDD%20with%20Agents/Spec-Driven%20Development%20with%20Coding%20Agents.md)
 - [02 AIUP vs SDD with Agents](SDD%20with%20Agents/AIUP%20vs%20SDD%20with%20Agents.md)
 
-----
+
 
 ## References
 
@@ -186,7 +180,7 @@ Additional context (by the AIUP presenter, Simon Martinelli):
 > Note: AIUP is an evolving methodology. When in doubt, prefer the official sources above over these notes.
 
 
-### Spec-Driven Development with Coding Agents
+## Spec-Driven Development with Coding Agents
 Official / primary sources:
 
 - [Full Course: Spec-Driven Development with Coding Agents](https://www.youtube.com/watch?v=hy8UstR2NEg&list=PLLzm-4pQz1NE) by JetBrains and DeepLearningAI (YouTube video)
@@ -197,7 +191,7 @@ Additional context:
 - [JetBrains](https://www.jetbrains.com)
 
 
-----
+
 ## License & Disclaimer
 
 **License:** This work is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) license.
