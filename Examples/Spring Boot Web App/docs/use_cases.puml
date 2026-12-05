@@ -1,0 +1,17 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Visitor" as visitor
+actor "Signed-in User" as user
+
+rectangle "Spring Social Login" {
+  usecase "UC-001 View home page" as UC001
+  usecase "UC-002 Sign in with social provider" as UC002
+}
+
+visitor --> UC001
+visitor --> UC002
+user --> UC001
+UC002 ..> UC001 : <<include>>
+@enduml
