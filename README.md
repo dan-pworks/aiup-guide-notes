@@ -4,19 +4,20 @@
 
 This repository is my own interpretation and understanding of the **AI Unified Process (AIUP)**. I’m documenting it to explain and describe how AIUP works, based on the official AIUP resources and the notes in this vault. This is a learning/reference guide, not an official specification.
 
-If you’re new to AIUP, start with the main guide: [AI Unified Process - SDD Guide.md](AI%20Unified%20Process%20-%20SDD%20Guide.md). 
-
-For where **AIUP** fits in a typical **SDLC** and how to approach design/architecture, see [AIUP in the SDLC process](SDLC/AIUP%20in%20the%20SDLC.md).
-
 
 ## Start here (learning path)
 
 1. Read this page for the big picture.
+
 2. Read the [AI Unified Process - SDD Guide.md](AI%20Unified%20Process%20-%20SDD%20Guide.md) for the full process (artifacts, phases, status, checklists).
+
 3. Walk through one example (same requirements, different stack):
    - [Spring Boot Web App](Examples/Spring%20Boot%20Web%20App/README.md)
    - [iOS/iPad App](Examples/iOS-iPad%20App/README.md)
+   
 4. Start your own project: copy an example's `docs/` skeleton, adapt `vision.md` / `requirements.md` / `stack.md`, then work use case by use case.
+
+5. To see how **AIUP** fits in a typical **SDLC** and how to approach design/architecture, see [AIUP in the SDLC process](SDLC/AIUP%20in%20the%20SDLC.md).
 
 | Starting point            | What to do first                                                          | Then                                                                                                                                                                   |
 | ------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -26,11 +27,11 @@ For where **AIUP** fits in a typical **SDLC** and how to approach design/archite
 
 ## What is AIUP?
 
-AIUP is a **Spec-Driven Development (SDD)** methodology where **requirements/specs are the source of truth** (not code). You describe *what the system must do* (behavior), then use AI to help implement and test it — while keeping specs, code, and tests aligned over time.
+AIUP is a **Spec-Driven Development (SDD)** methodology where **requirements/specs are the source of truth** (not code). You describe *what the system must do* (behavior), then *use AI to help implement and test it* — while keeping specs, code, and tests aligned over time.
 
 In practice:
 
-- Nothing gets built without a use case.
+- Nothing gets built without a Use Case.
 - Nothing is “done” without tests traceable to requirements.
 - When behavior changes, **update the spec first**, then reconcile code/tests to the spec.
 
@@ -45,14 +46,14 @@ flowchart LR
 
 ## Core principles
 
-| Principle | What it means for engineers |
-|---|---|
-| Requirements-centric | Use cases/specs are living artifacts, not throwaway prompts. |
-| AI-assisted | AI drafts/generates; humans own decisions, review, and business rules. |
-| Iterative | Specs, code, and tests evolve in small increments. |
-| Test-protected | Tests lock expected behavior so changes are safe. |
-| Stakeholder-centric | Business validation happens every iteration. |
-| Traceable | Requirements ↔ use cases ↔ rules ↔ tests ↔ code stay linked. |
+| Principle            | What it means for engineers                                            |
+| -------------------- | ---------------------------------------------------------------------- |
+| Requirements-centric | Use Cases/specs are living artifacts, not throwaway prompts.           |
+| AI-assisted          | AI drafts/generates; humans own decisions, review, and business rules. |
+| Iterative            | Specs, code, and tests evolve in small increments.                     |
+| Test-protected       | Tests lock expected behavior so changes are safe.                      |
+| Stakeholder-centric  | Business validation happens every iteration.                           |
+| Traceable            | Requirements ↔ use cases ↔ rules ↔ tests ↔ code stay linked.           |
 
 
 ## Lifecycle (phases)
@@ -68,31 +69,31 @@ flowchart LR
     T -->|spec change| C
 ```
 
-| Phase | Purpose | Main output | Notes |
-|---|---|---|---|
-| [01 Inception](Phases/01%20Inception.md) | Agree on problem, scope, goals/non-goals | Vision + initial requirements | Define what “in scope” means |
-| [02 Elaboration](Phases/02%20Elaboration.md) | Baseline domain and architecture | Entity model, UC model, stack/ADRs | De-risk before scaling build |
-| [03 Construction](Phases/03%20Construction.md) | Build spec-first, per use case | Working, tested use cases | Spec → implement → test → audit |
-| [04 Transition](Phases/04%20Transition.md) | Accept and release | Accepted increment, docs, release | UAT evidence, handover |
+| Phase                                          | Purpose                                  | Main output                        | Notes                           |
+| ---------------------------------------------- | ---------------------------------------- | ---------------------------------- | ------------------------------- |
+| [01 Inception](Phases/01%20Inception.md)       | Agree on problem, scope, goals/non-goals | Vision + initial requirements      | Define what “in scope” means    |
+| [02 Elaboration](Phases/02%20Elaboration.md)   | Baseline domain and architecture         | Entity model, UC model, Stack/ADRs | De-risk before scaling build    |
+| [03 Construction](Phases/03%20Construction.md) | Build spec-first, per use case           | Working, tested use cases          | Spec → implement → test → audit |
+| [04 Transition](Phases/04%20Transition.md)     | Accept and release                       | Accepted increment, docs, release  | UAT evidence, handover          |
 
 
-## Artifacts (the backbone)
+## Artifacts (*the backbone*)
 
-Artifacts live in `docs/` in a real project and are versioned with code. This vault includes a how-to + template for each:
+Artifacts live in `docs/` in a real project and are versioned with code. This repo includes a how-to + template for each:
 
-| Artifact | Why it exists | Note |
-|---|---|---|
-| Vision | Goals, users, scope, non-goals | [Vision](Artifacts/Vision.md) |
-| Requirements Catalog | FR/NFR/constraints with IDs | [Requirements Catalog](Artifacts/Requirements%20Catalog.md) |
-| Glossary | Shared domain language | [Glossary](Artifacts/Glossary.md) |
-| Entity Model | Domain entities/rules/relationships | [Entity Model](Artifacts/Entity%20Model.md) |
-| Stack File | Layers, locations, build/test commands | [Stack File](Artifacts/Stack%20File.md) |
-| Architecture Decision Record | Key decisions (ADR-*) with rationale | [Architecture Decision Record](Artifacts/Architecture%20Decision%20Record.md) |
-| Use Case Diagram | Actors ↔ use cases (coverage map) | [Use Case Diagram](Artifacts/Use%20Case%20Diagram.md) |
-| Use Case Specification | Behavior contract for one use case (UC-*) | [Use Case Specification](Artifacts/Use%20Case%20Specification.md) |
-| Test Case | End-to-end journey across UCs (TC-*) | [Test Case](Artifacts/Test%20Case.md) |
-| Open Questions | Gaps/ambiguities (OQ-*) — never guess | [Open Questions](Artifacts/Open%20Questions.md) |
-| Acceptance Protocol | UAT evidence/sign-off | [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md) |
+| Artifact                     | Why it exists                             | Note                                                                          |
+| ---------------------------- | ----------------------------------------- | ----------------------------------------------------------------------------- |
+| Vision                       | Goals, users, scope, non-goals            | [Vision](Artifacts/Vision.md)                                                 |
+| Requirements Catalog         | FR/NFR/Constraints with IDs               | [Requirements Catalog](Artifacts/Requirements%20Catalog.md)                   |
+| Glossary                     | Shared Domain Language                    | [Glossary](Artifacts/Glossary.md)                                             |
+| Entity Model                 | Domain Entities/Rules/Relationships       | [Entity Model](Artifacts/Entity%20Model.md)                                   |
+| Stack File                   | Layers, locations, build/test commands    | [Stack File](Artifacts/Stack%20File.md)                                       |
+| Architecture Decision Record | Key decisions (ADR-*) with rationale      | [Architecture Decision Record](Artifacts/Architecture%20Decision%20Record.md) |
+| Use Case Diagram             | Actors ↔ use cases (coverage map)         | [Use Case Diagram](Artifacts/Use%20Case%20Diagram.md)                         |
+| Use Case Specification       | Behavior contract for one use case (UC-*) | [Use Case Specification](Artifacts/Use%20Case%20Specification.md)             |
+| Test Case                    | End-to-end journey across UCs (TC-*)      | [Test Case](Artifacts/Test%20Case.md)                                         |
+| Open Questions               | Gaps/ambiguities (OQ-*) — never guess     | [Open Questions](Artifacts/Open%20Questions.md)                               |
+| Acceptance Protocol          | UAT evidence/sign-off                     | [Acceptance Protocol](Artifacts/Acceptance%20Protocol.md)                     |
 
 
 ## Use Case = Unit of work
@@ -112,13 +113,10 @@ flowchart LR
 
 ## Workflows
 
-| Workflow | When to use | Entry point |
-|---|---|---|
-| Greenfield | New project | [Phase A - Baseline](Greenfield%20Workflow/Phase%20A%20-%20Inception%20and%20Elaboration/Phase%20A%20-%20Baseline.md) |
-| Brownfield | Existing project/system | [Phase A - Reverse-Engineer Baseline](Brownfield%20Workflow/Phase%20A%20-%20Inventory%20and%20Baseline/Phase%20A%20-%20Reverse-Engineer%20Baseline.md) |
-
-- Greenfield: [Phase B - Build Use Cases](Greenfield%20Workflow/Phase%20B%20-%20Construction/Phase%20B%20-%20Build%20Use%20Cases.md) · [Phase C - Release and Handover](Greenfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md)
-- Brownfield: [Phase B - Spec-First Evolution](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md) · [Phase C - Release and Handover](Brownfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md)
+| Workflow   | When to use             | Entry point                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ---------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Greenfield | New project             | [Phase A - Baseline](Greenfield%20Workflow/Phase%20A%20-%20Inception%20and%20Elaboration/Phase%20A%20-%20Baseline.md)<br>[Phase B - Build Use Cases](Greenfield%20Workflow/Phase%20B%20-%20Construction/Phase%20B%20-%20Build%20Use%20Cases.md) <br>[Phase C - Release and Handover](Greenfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md)                                                |
+| Brownfield | Existing project/system | [Phase A - Reverse-Engineer Baseline](Brownfield%20Workflow/Phase%20A%20-%20Inventory%20and%20Baseline/Phase%20A%20-%20Reverse-Engineer%20Baseline.md)<br>[Phase B - Spec-First Evolution](Brownfield%20Workflow/Phase%20B%20-%20Evolve%20Spec-First/Phase%20B%20-%20Spec-First%20Evolution.md)<br>[Phase C - Release and Handover](Brownfield%20Workflow/Phase%20C%20-%20Transition/Phase%20C%20-%20Release%20and%20Handover.md) |
 
 **Brownfield rule of thumb:** reverse-engineer before you rewrite; reconcile, don’t regenerate.
 
@@ -151,7 +149,7 @@ Each example includes a ready-to-copy `docs/` skeleton (vision, requirements, gl
 ```
 
 
-## SDD with Agents
+## SDD with Agents and AIUP
 
 A small companion section comparing AIUP with the "Spec-Driven Development with Coding Agents" workflow (DeepLearning.AI + JetBrains, Paul Everitt).
 
@@ -190,6 +188,7 @@ Additional context (by the AIUP presenter, Simon Martinelli):
 Official / primary sources:
 
 - [Full Course: Spec-Driven Development with Coding Agents](https://www.youtube.com/watch?v=hy8UstR2NEg&list=PLLzm-4pQz1NE) by JetBrains and DeepLearningAI (YouTube video)
+- [Spec-Driven Development with Coding Agents](https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents) DeepLearningAI Course
 
 Additional context:
 
