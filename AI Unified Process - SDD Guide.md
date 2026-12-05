@@ -6,7 +6,6 @@ This guide explains how to apply the **AI Unified Process (AIUP)** for Spec-Driv
 
 **Sources (official):** [AI Unified Process](https://github.com/ai-unified-process) · [Methodology](https://unifiedprocess.ai/methodology.html) · [Tools](https://unifiedprocess.ai/tools.html) · [Tutorial](https://unifiedprocess.ai/tutorial.html). Created by Simon Martinelli.
 
----
 
 ## 1. What AIUP is
 
@@ -20,7 +19,6 @@ AIUP is a spec-driven development methodology where **requirements — not code 
 
 **Heritage:** the Rational Unified Process (RUP) adapted for AI-driven workflows — use-case-driven, architecture-centric, iterative and incremental.
 
----
 
 ## 2. Core principles
 
@@ -33,7 +31,6 @@ AIUP is a spec-driven development methodology where **requirements — not code 
 
 Non-negotiables (never cut): validation at trust boundaries, error handling that prevents data loss, security, accessibility, and anything the stakeholder asked for.
 
----
 
 ## 3. The artifacts (the backbone)
 
@@ -55,7 +52,6 @@ These files carry the process. Each step reads earlier artifacts and produces/up
 
 **Rule:** gaps in a specification never become guesses. Record them as open questions (`OQ-*`); a blocking question stops the affected use case until answered.
 
----
 
 ## 4. Phases and the iteration model
 
@@ -89,7 +85,6 @@ flowchart LR
 - **[Construction](Phases/03%20Construction.md)** — build use case by use case (spec → implement → test → coverage). Outcome: working, tested use cases.
 - **[Transition](Phases/04%20Transition.md)** — hand over: acceptance, user guide, release notes, production readiness. Outcome: accepted, releasable system.
 
----
 
 ## 5. The use case: the unit of work
 
@@ -108,7 +103,6 @@ A good `UC-*.md` specification contains:
 
 Keep use cases **disjoint** (a step belongs to one use case). Chain use cases through data/state (one use case's postcondition satisfies the next's precondition) and model end-to-end journeys as **test cases / business processes**, not by merging use cases.
 
----
 
 ## 6. Status model (who decides what)
 
@@ -138,7 +132,6 @@ Notes:
 - Implement/test steps should **not** silently flip status; they report. Coverage reports what's missing and suggests the next status.
 - Requirement status follows the use cases that realize it (update during review/release checkpoints, not obsessively after every step).
 
----
 
 ## 7. Greenfield workflow (new project) — step by step
 
@@ -192,7 +185,6 @@ See [Phase C - Release and Handover](Greenfield%20Workflow/Phase%20C%20-%20Trans
 15. **User guide & release notes.** ([Glossary](Artifacts/Glossary.md)) — from accepted specs/status, not commits.
 16. **Operate & improve.** — deploy/monitor; feedback re-enters as a spec change (section 9).
 
----
 
 ## 8. Brownfield workflow (existing project) — step by step
 
@@ -229,7 +221,6 @@ See [Phase C - Release and Handover](Brownfield%20Workflow/Phase%20C%20-%20Trans
 
 **Brownfield rules of thumb:** reverse-engineer before you rewrite; reconcile, don't regenerate; slice big systems; baseline known debt explicitly.
 
----
 
 ## 9. Handling change (new feature, change request, bug)
 
@@ -244,7 +235,6 @@ All work is a change to a use case. There is no separate "bug mode" command — 
 
 This keeps spec, code, and tests in sync and prevents "fixes" that silently contradict the agreed behavior.
 
----
 
 ## 10. Guardrails (how you keep it honest)
 
@@ -255,7 +245,6 @@ This keeps spec, code, and tests in sync and prevents "fixes" that silently cont
 - **Decision rights:** define what the agent may decide alone, must ask about, and must never do. Deviations from an ADR are escalated, not assumed.
 - **Evidence over claims:** "done" means a passing test run / completed audit / confirmed acceptance — not "looks good".
 
----
 
 ## 11. Applying this to any tech stack
 
@@ -271,7 +260,6 @@ The methodology is stack-agnostic. To adapt it to your project:
 
 See [Examples/](Examples/) for two filled-in doc sets (same requirements, different stacks): [Spring Boot Web App](Examples/Spring%20Boot%20Web%20App/README.md) and [iOS/iPad App](Examples/iOS-iPad%20App/README.md). Each shows the complete `docs/` artifact set plus prompts/agent setup you can copy to start a new project.
 
----
 
 ## 12. Quick checklists
 
@@ -292,7 +280,6 @@ See [Examples/](Examples/) for two filled-in doc sets (same requirements, differ
 - [ ] Specs reviewed before building.
 - [ ] Working, tested increment demoed; changes fed back into specs.
 
----
 
 ## 13. Glossary (AIUP terms)
 

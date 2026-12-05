@@ -15,20 +15,20 @@ They are compatible: you can run AIUP's process and use the SDD-with-agents loop
 
 ## Side-by-side
 
-| Aspect | AIUP (this vault) | SDD with Agents (video) |
-|---|---|---|
-| Core idea | Unified process adapted for AI: specs drive the whole lifecycle | Specs drive an agent through a repeatable feature loop |
-| Primary unit of work | Use case / feature with full artifact trail | Feature/roadmap item with a feature spec |
-| Structure | 4 phases + workflows (A/B/C) | Constitution + plan/implement/validate/replan loop |
-| Key starting artifact | Vision, requirements, glossary, entity model, architecture, use-case model | Constitution: `mission`, `tech stack`, `roadmap` |
-| Per-feature artifacts | Use-case spec, test case, acceptance record, status | Feature `plan`, `requirements`, `validation` (names may vary) |
-| Traceability | Explicit (UC -> test -> acceptance -> status) | Practical traceability via specs + Git commits/branches + changelog |
-| Human role | Reviews/approves artifacts; owns decisions | Architect/supervisor; reviews diffs and validates behavior |
-| Git usage | Recommended for versioning/review/audit trail (process-level) | Central to the loop: feature branches, small commits, merge after validation |
-| Brownfield | Dedicated Phase A inventory/reverse-engineer baseline | Agent derives constitution from existing code/docs, then same loop |
-| Automation | Prompts/skills/agent instructions (tool-agnostic) | Agent skills for repeatable workflows (changelog, validation, etc.) |
-| Tooling stance | Tool-agnostic; can map to Claude/Codex/Copilot/OpenCode | Tool-agnostic; emphasizes portable specs/skills across agents/editors |
-| "Done" | Status-driven (Draft->Reviewed->Approved->Implemented->Tested->Done) | Feature validated/reviewed and merged; roadmap updated |
+| Aspect                | AIUP (this vault)                                                          | SDD with Agents (video)                                                      |
+| --------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Core idea             | Unified process adapted for AI: specs drive the whole lifecycle            | Specs drive an agent through a repeatable feature loop                       |
+| Primary unit of work  | Use case / feature with full artifact trail                                | Feature / roadmap item with a feature spec                                   |
+| Structure             | 4 phases + workflows (A/B/C)                                               | Constitution + plan/implement/validate/replan loop                           |
+| Key starting artifact | Vision, requirements, glossary, entity model, architecture, use-case model | Constitution: `mission`, `tech stack`, `roadmap`                             |
+| Per-feature artifacts | Use-case spec, test case, acceptance record, status                        | Feature `plan`, `requirements`, `validation` (names may vary)                |
+| Traceability          | Explicit (UC -> test -> acceptance -> status)                              | Practical traceability via specs + Git commits/branches + changelog          |
+| Human role            | Reviews/approves artifacts; owns decisions                                 | Architect/supervisor; reviews diffs and validates behavior                   |
+| Git usage             | Recommended for versioning/review/audit trail (process-level)              | Central to the loop: feature branches, small commits, merge after validation |
+| Brownfield            | Dedicated Phase A inventory/reverse-engineer baseline                      | Agent derives constitution from existing code/docs, then same loop           |
+| Automation            | Prompts/skills/agent instructions (tool-agnostic)                          | Agent skills for repeatable workflows (changelog, validation, etc.)          |
+| Tooling stance        | Tool-agnostic; can map to Claude/Codex/Copilot/OpenCode                    | Tool-agnostic; emphasizes portable specs/skills across agents/editors        |
+| "Done"                | Status-driven (Draft->Reviewed->Approved->Implemented->Tested->Done)       | Feature validated/reviewed and merged; roadmap updated                       |
 
 ## Flow comparison
 
@@ -100,11 +100,13 @@ flowchart LR
 ## Practical combination (recommended)
 
 1. Use **AIUP** to define the baseline: vision, requirements, use cases, architecture, statuses.
+
 2. For each AIUP use case, run the **SDD with Agents** loop:
-   - plan feature spec (plan/requirements/validation) on a branch,
-   - implement in small commits,
-   - validate/review,
-   - merge and update AIUP status/test/acceptance artifacts.
+   - Plan feature spec (plan/requirements/validation) on a branch,
+   - Implement in small commits,
+   - Validate/review,
+   - Merge and update AIUP status/test/acceptance artifacts.
+
 3. Use replanning to feed learnings back into AIUP artifacts (roadmap, ADRs, requirements).
 
 This gives AIUP's traceability with SDD-with-agents' day-to-day agent discipline.
