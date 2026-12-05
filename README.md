@@ -184,9 +184,7 @@ Additional context (by the AIUP presenter, Simon Martinelli):
 
 > Note: AIUP is an evolving methodology. When in doubt, prefer the official sources above over these notes.
 
-
-
-## Spec-Driven Development with Coding Agents
+### Spec-Driven Development with Coding Agents
 Official / primary sources:
 
 - [Full Course: Spec-Driven Development with Coding Agents](https://www.youtube.com/watch?v=hy8UstR2NEg&list=PLLzm-4pQz1NE) by JetBrains and DeepLearningAI (YouTube video)
